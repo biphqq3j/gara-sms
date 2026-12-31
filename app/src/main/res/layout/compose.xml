@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Frame">
+    <include layout="@layout/header"/>
+    <ScrollView style="@style/Scroll">
+        <LinearLayout style="@style/Frame" android:paddingLeft="13dp" android:paddingRight="13dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView style="@style/Label" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                    android:text="@string/address" android:labelFor="@id/number"/>
+                <Button android:id="@+id/contact" style="@style/Row" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:minHeight="34dp" android:padding="5dp"
+                    android:textSize="14sp" android:text="@string/contact" android:nextFocusDown="@id/number"/>
+            </LinearLayout>
+            <EditText android:id="@id/number" style="@style/Field" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="phone" android:hint="@string/address_hint" android:singleLine="true"
+                android:imeOptions="actionNext|flagNoExtractUi" android:nextFocusDown="@+id/body" android:nextFocusUp="@id/contact" />
+            <TextView style="@style/Label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/message_form" android:drawablePadding="6dp" android:gravity="center_vertical" android:text="@string/body" android:labelFor="@id/body"/>
+            <EditText android:id="@id/body" style="@style/Field" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_weight="1" android:gravity="top"
+                android:minLines="3" android:maxLines="8" android:scrollbars="vertical"
+                android:inputType="textMultiLine|textShortMessage" android:hint="@string/body_hint"
+                android:nextFocusUp="@id/number" android:nextFocusDown="@+id/review"/>
+            <TextView android:id="@+id/estimate" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/stamp" android:textStyle="bold" android:gravity="end" android:paddingTop="6dp"/>
+            <TextView android:id="@+id/composeHint" style="@style/Note" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:paddingTop="5dp" android:paddingBottom="8dp" />
+        </LinearLayout>
+    </ScrollView>
+    <Button android:id="@id/review" style="@style/Action" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/review" android:nextFocusUp="@id/body"/>
+</LinearLayout>

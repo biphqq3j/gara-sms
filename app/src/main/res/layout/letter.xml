@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+    android:paddingLeft="12dp" android:paddingRight="12dp" android:paddingTop="6dp" android:paddingBottom="5dp">
+    <TextView android:id="@id/date" style="@style/Note" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="center_horizontal"
+        android:layout_marginTop="6dp" android:layout_marginBottom="7dp" android:textStyle="bold"/>
+    <TextView android:id="@+id/bubble" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:paddingTop="8dp" android:paddingBottom="8dp" android:paddingLeft="12dp" android:paddingRight="12dp"
+        android:lineSpacingExtra="2dp" android:textColor="@color/night" />
+    <TextView android:id="@+id/status" style="@style/Note" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginTop="3dp" />
+</LinearLayout>

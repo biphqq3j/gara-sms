@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Frame">
+    <include layout="@layout/header"/>
+    <ScrollView style="@style/Scroll">
+        <LinearLayout style="@style/Frame" android:padding="8dp">
+            <TextView style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/reception"/>
+            <Button android:id="@+id/defaultApp" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/notice" android:drawableLeft="@drawable/courier" android:drawablePadding="10dp" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/tone" android:drawableLeft="@drawable/telegraph_key" android:drawablePadding="10dp" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/vibration" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/storage_title"/>
+            <Button android:id="@+id/alerts" android:drawableLeft="@drawable/wires" android:drawablePadding="10dp" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/etws"/>
+            <Button android:id="@+id/export" android:drawableLeft="@drawable/message_form" android:drawablePadding="10dp" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/export_title"/>
+            <Button android:id="@+id/keys" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/calibrate"/>
+            <Button android:id="@+id/guideMode" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tariffs"/>
+            <Button android:id="@+id/local" android:text="@string/domestic_table" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/abroad" android:text="@string/foreign_table" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/price_note"/>
+            <Button android:id="@+id/about" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/help"/>
+            <Button android:id="@+id/license" style="@style/Row" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/license"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

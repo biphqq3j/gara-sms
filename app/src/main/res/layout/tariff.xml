@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/paper">
+    <TextView style="@style/Note" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/table_hint" android:padding="10dp"/>
+    <ListView android:id="@+id/tiers" android:layout_width="match_parent" android:layout_height="210dp"
+        android:divider="@color/rule" android:dividerHeight="1dp" android:listSelector="@drawable/list_selection"/>
+</LinearLayout>

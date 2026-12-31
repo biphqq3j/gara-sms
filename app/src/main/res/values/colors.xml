@@ -1,0 +1,13 @@
+<resources>
+    <color name="ink">#133F40</color>
+    <color name="night">#0B2D30</color>
+    <color name="paper">#FAF3DF</color>
+    <color name="sheet">#FFFCF4</color>
+    <color name="faded">#505E56</color>
+    <color name="rule">#CFC6AB</color>
+    <color name="stamp">#AB3727</color>
+    <color name="vermilion">#CE4930</color>
+    <color name="gold">#F4C76A</color>
+    <color name="focus">#FBE2A0</color>
+    <color name="jade">#CEE6D9</color>
+</resources>

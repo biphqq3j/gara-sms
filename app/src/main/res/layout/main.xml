@@ -1,0 +1,51 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Frame">
+    <include layout="@layout/header" />
+    <LinearLayout android:id="@+id/cost" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="47dp" android:gravity="center_vertical" android:focusable="true" android:clickable="true"
+        android:paddingLeft="13dp" android:paddingRight="13dp" android:background="@drawable/row">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Note"
+            android:gravity="center_vertical" android:drawableLeft="@drawable/wires" android:drawablePadding="6dp" android:text="@string/month_title" android:textStyle="bold" />
+        <TextView android:id="@+id/volume" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:gravity="center" android:textSize="14sp"/>
+        <TextView android:id="@+id/total" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textStyle="bold" android:textSize="20sp" android:textColor="@color/stamp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp" android:text="@string/arrow" android:textSize="20sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/ink"
+        android:gravity="center_vertical" android:paddingLeft="13dp" android:paddingRight="13dp"
+        android:paddingTop="4dp" android:paddingBottom="4dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/history" android:textColor="@color/paper" android:textSize="14sp" android:letterSpacing="0.2" android:textStyle="bold"/>
+        <com.github.biphqq3j.gara_sms.Tape android:layout_width="0dp" android:layout_weight="1" android:layout_height="12dp"
+            android:layout_marginLeft="10dp" android:layout_marginRight="10dp" />
+        <TextView android:id="@+id/unread" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/gold" android:textSize="14sp"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:divider="@color/rule" android:dividerHeight="1dp" android:listSelector="@drawable/list_selection"
+            android:nextFocusDown="@+id/write" android:nextFocusUp="@id/cost" />
+        <ScrollView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:fillViewport="true" android:focusable="false">
+            <LinearLayout style="@style/Frame" android:gravity="center" android:padding="14dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="86dp" android:src="@drawable/landscape"
+                    android:importantForAccessibility="no" android:adjustViewBounds="true"/>
+                <TextView android:id="@+id/emptyTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textStyle="bold" android:textSize="18sp" android:gravity="center" android:layout_marginTop="6dp"/>
+                <TextView android:id="@+id/emptyHint" style="@style/Note" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:gravity="center" android:layout_marginTop="6dp"/>
+                <Button android:id="@+id/setup" style="@style/Action" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="12dp" android:visibility="gone"/>
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/night">
+        <Button android:id="@+id/write" style="@style/Corner" android:text="@string/write" android:nextFocusUp="@id/list" />
+        <Button android:id="@+id/settings" style="@style/Corner" android:text="@string/settings" android:layout_marginLeft="1dp" android:nextFocusUp="@id/list" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1dp" android:background="@color/night">
+        <Button android:id="@+id/nextUnread" style="@style/Corner" android:text="@string/next_unread" />
+        <Button android:id="@+id/bill" style="@style/Corner" android:text="@string/bill" android:layout_marginLeft="1dp" />
+    </LinearLayout>
+</LinearLayout>

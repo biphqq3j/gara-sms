@@ -1,0 +1,16 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:descendantFocusability="afterDescendants" android:focusable="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="14dp">
+        <TextView android:id="@id/range" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="14sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            style="@style/Label" android:labelFor="@+id/price" android:text="@string/price_label"/>
+        <EditText android:id="@id/price" style="@style/Field"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:singleLine="true" android:selectAllOnFocus="true" android:inputType="numberDecimal"/>
+        <TextView android:id="@+id/example" style="@style/Note" android:paddingTop="6dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>

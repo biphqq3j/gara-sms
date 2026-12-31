@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">つばめ電信・見本</string>
+    <string-array name="people">
+        <item>09000000001</item><item>08000000002</item><item>07000000003</item>
+    </string-array>
+    <string-array name="samples">
+        <item>花の便りを、楽しみにしています。</item>
+        <item>明日の待ち合わせ、どこにする？</item>
+        <item>駅前の時計台でどうかな。</item>
+        <item>切符が取れました。窓側です。</item>
+        <item>朝の九時なら、始発の汽車に間に合うよ。</item>
+        <item>了解。時計台の下で待ってるね。</item>
+    </string-array>
+</resources>

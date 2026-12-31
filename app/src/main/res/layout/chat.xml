@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/Frame">
+    <include layout="@layout/header"/>
+    <ListView android:id="@id/list" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:stackFromBottom="true" android:divider="@null"
+        android:listSelector="@drawable/list_selection" android:nextFocusDown="@+id/reply" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/night">
+        <Button android:id="@+id/reply" style="@style/Corner" android:text="@string/reply" android:nextFocusUp="@id/list" />
+        <Button android:id="@+id/details" style="@style/Corner" android:text="@string/details" android:layout_marginLeft="1dp" android:nextFocusUp="@id/list" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1dp" android:background="@color/night">
+        <Button android:id="@+id/oldest" style="@style/Corner" android:text="@string/oldest" />
+        <Button android:id="@+id/newest" style="@style/Corner" android:text="@string/newest" android:layout_marginLeft="1dp" />
+    </LinearLayout>
+</LinearLayout>
